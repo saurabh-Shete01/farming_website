@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bhagwa Fresh Farms - fresh Bhagwa pomegranates from Kadlaas, Sangola, Maharashtra. Retail and wholesale enquiries welcome.">
+  <title>Bhagwa Fresh Farms | Farm Fresh Pomegranates</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <style>
+    :root{--green:#14532d;--green2:#198754;--cream:#f7f8f1;--gold:#ffc857}
+    *{scroll-behavior:smooth}
+    body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#26332b}
+    .navbar{background:rgba(13,62,35,.97);padding:14px 0}
+    .navbar-brand{font-weight:800;letter-spacing:.2px}
+    .nav-link{color:#fff!important;margin:0 5px}
+    .nav-link:hover{color:var(--gold)!important}
+    .hero{min-height:92vh;display:flex;align-items:center;color:#fff;padding:125px 0 80px;
+      background:linear-gradient(90deg,rgba(5,35,18,.82),rgba(5,35,18,.28)),url('https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero h1{font-size:clamp(2.7rem,6vw,5.4rem);font-weight:850;line-height:1.05}
+    .hero h1 span{color:var(--gold)}
+    .hero p{max-width:620px;font-size:1.15rem;line-height:1.8}
+    .btn-gold{background:var(--gold);border:0;color:#23351f;font-weight:700}
+    .btn-gold:hover{background:#f2b82f;color:#172719}
+    .section{padding:88px 0}
+    .eyebrow{color:var(--green2);font-weight:800;letter-spacing:2px;font-size:.78rem}
+    .section-title{font-weight:850;color:#173c27}
+    .about-img{width:100%;height:430px;object-fit:cover;border-radius:22px}
+    .product-card{height:100%;border:0;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px #173c2714;transition:.3s}
+    .product-card:hover{transform:translateY(-8px);box-shadow:0 18px 36px #173c2726}
+    .product-card img{height:245px;width:100%;object-fit:cover}
+    .feature{background:#fff;border-radius:16px;padding:28px 18px;height:100%;box-shadow:0 8px 24px #173c2710}
+    .feature i{font-size:2.1rem;color:var(--green2)}
+    .gallery img{height:280px;width:100%;object-fit:cover;border-radius:16px;transition:.3s}
+    .gallery img:hover{transform:scale(1.025)}
+    .soft{background:var(--cream)}
+    .contact-panel{background:#fff;border-radius:20px;padding:32px;box-shadow:0 12px 35px #173c2712}
+    .form-control,.form-select{padding:13px;border-radius:10px}
+    .footer{background:#103d24;color:#eaf3ec;padding:48px 0 20px}
+    .footer a{color:#fff;text-decoration:none}
+    .whatsapp{position:fixed;right:22px;bottom:22px;z-index:1050;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;font-size:30px;box-shadow:0 5px 18px #0003;text-decoration:none}
+    .whatsapp:hover{background:#128c7e;color:#fff}
+    @media(max-width:767px){.section{padding:62px 0}.hero{min-height:85vh}.about-img{height:300px}.gallery img{height:230px}}
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#"><i class="bi bi-flower1 text-warning me-2"></i>Bhagwa Fresh Farms</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-gold ms-lg-3 mt-3 mt-lg-0" href="https://wa.me/919823044813" target="_blank" rel="noopener">Order on WhatsApp</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="container">
+    <div class="col-lg-8">
+      <div class="text-uppercase fw-bold text-warning mb-3" style="letter-spacing:3px">Fresh from our farm</div>
+      <h1>Nature's Finest <span>Bhagwa</span> Pomegranates</h1>
+      <p class="my-4">Fresh, carefully selected pomegranates from Kadlaas, Sangola, Maharashtra. We welcome both retail customers and wholesale buyers.</p>
+      <a href="#products" class="btn btn-success btn-lg me-2 mb-2">Explore Products</a>
+      <a href="#contact" class="btn btn-gold btn-lg mb-2">Get a Quote</a>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6"><img class="about-img" src="https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?auto=format&fit=crop&w=1100&q=85" alt="Fresh pomegranates"></div>
+      <div class="col-lg-6">
+        <div class="eyebrow mb-2">ABOUT OUR FARM</div>
+        <h2 class="section-title display-6 mb-3">Growing with care. Delivering freshness.</h2>
+        <p class="text-secondary">Welcome to Bhagwa Fresh Farms. We focus on quality Bhagwa pomegranates and aim to make farm-fresh produce accessible to customers, retailers, traders and businesses.</p>
+        <p class="text-secondary">Based in Kadlaas, Sangola, Maharashtra, we welcome enquiries for individual purchases and bulk requirements.</p>
+        <div class="row mt-4 g-3">
+          <div class="col-6"><h3 class="text-success fw-bold mb-0">Farm Fresh</h3><span class="text-secondary">Carefully selected produce</span></div>
+          <div class="col-6"><h3 class="text-success fw-bold mb-0">Bulk Orders</h3><span class="text-secondary">Wholesale enquiries welcome</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="products">
+  <div class="container">
+    <div class="text-center mb-5"><div class="eyebrow">WHAT WE OFFER</div><h2 class="section-title display-6">Our Pomegranate Range</h2><p class="text-secondary">Tell us what quantity you need and we'll get back to you.</p></div>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?auto=format&fit=crop&w=900&q=85" alt="Whole pomegranates"><div class="card-body p-4 text-center"><h4 class="fw-bold">Premium Bhagwa</h4><p class="text-secondary">Selected fruits for customers looking for premium quality.</p><a class="btn btn-outline-success" href="https://wa.me/919823044813?text=Hello%2C%20I%20am%20interested%20in%20Premium%20Bhagwa%20pomegranates." target="_blank" rel="noopener">Enquire Now</a></div></div></div>
+      <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=900&q=85" alt="Pomegranate seeds"><div class="card-body p-4 text-center"><h4 class="fw-bold">Fresh Pomegranates</h4><p class="text-secondary">Fresh fruit options for families, shops and retailers.</p><a class="btn btn-outline-success" href="https://wa.me/919823044813?text=Hello%2C%20I%20am%20interested%20in%20fresh%20pomegranates." target="_blank" rel="noopener">Enquire Now</a></div></div></div>
+      <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=900&q=85" alt="Fresh fruit selection"><div class="card-body p-4 text-center"><h4 class="fw-bold">Wholesale Supply</h4><p class="text-secondary">Bulk supply enquiries for traders and businesses.</p><a class="btn btn-outline-success" href="https://wa.me/919823044813?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20wholesale%20supply." target="_blank" rel="noopener">Enquire Now</a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="text-center mb-5"><div class="eyebrow">THE FARM DIFFERENCE</div><h2 class="section-title display-6">Why Choose Us?</h2></div>
+    <div class="row g-4 text-center">
+      <div class="col-6 col-lg-3"><div class="feature"><i class="bi bi-basket2"></i><h5 class="fw-bold mt-3">Fresh Produce</h5><p class="small text-secondary mb-0">Freshness is our priority.</p></div></div>
+      <div class="col-6 col-lg-3"><div class="feature"><i class="bi bi-patch-check"></i><h5 class="fw-bold mt-3">Quality Focus</h5><p class="small text-secondary mb-0">Carefully selected fruits.</p></div></div>
+      <div class="col-6 col-lg-3"><div class="feature"><i class="bi bi-truck"></i><h5 class="fw-bold mt-3">Bulk Enquiries</h5><p class="small text-secondary mb-0">We welcome wholesale buyers.</p></div></div>
+      <div class="col-6 col-lg-3"><div class="feature"><i class="bi bi-chat-heart"></i><h5 class="fw-bold mt-3">Personal Support</h5><p class="small text-secondary mb-0">Speak with us directly.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft gallery" id="gallery">
+  <div class="container">
+    <div class="text-center mb-5"><div class="eyebrow">A GLIMPSE OF FRESHNESS</div><h2 class="section-title display-6">Our Gallery</h2></div>
+    <div class="row g-3">
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?auto=format&fit=crop&w=900&q=85" alt="Pomegranates in a pile"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?auto=format&fit=crop&w=900&q=85" alt="Fresh pomegranate fruit"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=900&q=85" alt="Pomegranate seeds"></div>
+    </div>
+    <p class="small text-secondary text-center mt-3">Replace these sample photos with your own farm and product photographs for the best results.</p>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5">
+        <div class="eyebrow">GET IN TOUCH</div><h2 class="section-title display-6 mb-3">Let's talk pomegranates.</h2>
+        <p class="text-secondary">For retail orders, wholesale rates or supply enquiries, send us a message. We'll connect with you on WhatsApp.</p>
+        <p><i class="bi bi-geo-alt-fill text-success me-2"></i>Kadlaas, Sangola, Maharashtra, India</p>
+        <p><i class="bi bi-telephone-fill text-success me-2"></i>+91 98230 44813</p>
+        <p><i class="bi bi-whatsapp text-success me-2"></i>WhatsApp enquiries welcome</p>
+      </div>
+      <div class="col-lg-7">
+        <form class="contact-panel" onsubmit="sendWhatsApp(event)">
+          <div class="row g-3">
+            <div class="col-md-6"><label class="form-label" for="name">Your name</label><input class="form-control" id="name" required placeholder="Enter your name"></div>
+            <div class="col-md-6"><label class="form-label" for="phone">Mobile number</label><input class="form-control" id="phone" type="tel" required placeholder="Enter mobile number"></div>
+            <div class="col-12"><label class="form-label" for="enquiry">Enquiry type</label><select class="form-select" id="enquiry" required><option value="">Choose enquiry type</option><option>Retail order</option><option>Wholesale order</option><option>Other enquiry</option></select></div>
+            <div class="col-12"><label class="form-label" for="message">Message</label><textarea class="form-control" id="message" rows="4" required placeholder="Tell us the quantity or details you need"></textarea></div>
+            <div class="col-12"><button class="btn btn-success btn-lg w-100" type="submit"><i class="bi bi-whatsapp me-2"></i>Send Enquiry on WhatsApp</button></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer text-center">
+  <div class="container">
+    <h4 class="fw-bold">Bhagwa Fresh Farms</h4><p class="mb-3">Freshness from our farm to your home.</p>
+    <a class="fs-3" href="https://wa.me/919823044813" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+    <hr class="border-light opacity-25 my-4">
+    <small>© <span id="year"></span> Bhagwa Fresh Farms. All rights reserved.</small>
+  </div>
+</footer>
+<a class="whatsapp" href="https://wa.me/919823044813" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  function sendWhatsApp(event){
+    event.preventDefault();
+    const name=document.getElementById('name').value.trim();
+    const phone=document.getElementById('phone').value.trim();
+    const enquiry=document.getElementById('enquiry').value;
+    const message=document.getElementById('message').value.trim();
+    const body=`Hello Bhagwa Fresh Farms!%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(phone)}%0AEnquiry: ${encodeURIComponent(enquiry)}%0AMessage: ${encodeURIComponent(message)}`;
+    window.open(`https://wa.me/919823044813?text=${body}`,'_blank','noopener');
+  }
+</script>
+</body>
+</html>
